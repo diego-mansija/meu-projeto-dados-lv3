@@ -77,4 +77,4 @@ Para iniciar o monitoramento local:
 
 A aplicação está hospedada no Streamlit Community Cloud e pode ser acessada através do link:
 
-[Acesse o Dashboard Logístico Online]()
+[Acesse o Dashboard Logístico Online](https://meu-projeto-dados-lv3.streamlit.app/)
