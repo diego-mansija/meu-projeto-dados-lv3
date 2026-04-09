@@ -1,0 +1,21 @@
+PedidoID,Destino,lat,lon,Distancia_KM,Status
+1001,São Paulo,-23.55,-46.63,2435,Pendente
+1002,Rio de Janeiro,-22.9,-43.17,1846,Pendente
+1003,Belo Horizonte,-19.91,-43.93,624,Em trânsito
+1004,Curitiba,-25.42,-49.27,1504,Em trânsito
+1005,Porto Alegre,-30.03,-51.21,825,Pendente
+1006,Salvador,-12.97,-38.5,928,Entregue
+1007,Recife,-8.05,-34.88,2423,Pendente
+1008,Fortaleza,-3.71,-38.54,434,Pendente
+1009,Brasília,-15.79,-47.88,1152,Entregue
+1010,Manaus,-3.11,-60.02,1765,Em trânsito
+1011,Campinas,-22.9,-47.06,1649,Pendente
+1012,Vitória,-20.31,-40.31,900,Em trânsito
+1013,Goiânia,-16.68,-49.25,2297,Entregue
+1014,Belém,-1.45,-48.5,1543,Em trânsito
+1015,São Luís,-2.53,-44.3,102,Em trânsito
+1016,Maceió,-9.66,-35.7,778,Entregue
+1017,Natal,-5.79,-35.2,363,Entregue
+1018,João Pessoa,-7.11,-34.86,2300,Pendente
+1019,Aracaju,-10.94,-37.07,1509,Pendente
+1020,Cuiabá,-15.6,-56.1,730,Entregue
